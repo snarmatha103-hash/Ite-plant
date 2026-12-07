@@ -1,0 +1,73 @@
+https://images.<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Gallery</title>
+    <style>
+        body{font-family:Arial;margin:15px;background:#f9f9f9}
+        h1{font-size:28px}
+        img,video{max-width:100%;border-radius:10px;border:1px solid #ccc}
+        figcaption{font-style:italic;color:#555;margin-top:5px}
+        audio,video{width:100%;max-width:600px}
+    </style>
+</head>
+<body>
+
+    <h1>Multimedia Gallery</h1>
+    <p>Images, Audio and Video in a Web Page</p>
+
+    <h2>1. Image</h2>
+    <figure>
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" alt="Sunset">
+        <figcaption>Figure 1: Sunset over the mountains</figcaption>
+    </figure>
+
+    <h2>2. Audio</h2>
+    <audio controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <h2>3. Video</h2>
+    <video controls poster="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Gallery</title>
+    <style>
+        body{font-family:Arial;margin:15px;background:#f9f9f9}
+        h1{font-size:28px}
+        img,video{max-width:100%;border-radius:10px;border:1px solid #ccc}
+        figcaption{font-style:italic;color:#555;margin-top:5px}
+        audio,video{width:100%;max-width:600px}
+    </style>
+</head>
+<body>
+
+    <h1>Multimedia Gallery</h1>
+    <p>Images, Audio and Video in a Web Page</p>
+
+    <h2>1. Image</h2>
+    <figure>
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" alt="Sunset">
+        <figcaption>Figure 1: Sunset over the mountains</figcaption>
+    </figure>
+
+    <h2>2. Audio</h2>
+    <audio controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <h2>3. Video</h2>
+    <video controls poster="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+
+</body>
+</html>.com/photo-1506905925346-21bda4d32df4?w=800
